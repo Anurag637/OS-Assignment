@@ -1,4 +1,4 @@
-# OS Lab Assignment 1 - Process Management
+# OS Lab Assignment 1 to 4
 
 ## Description
 Python implementation of Linux process management operations using os and subprocess modules as per ENCS351 Operating Systems lab requirements.
@@ -22,3 +22,4 @@ git clone <your-repo-url>
 
 # Run the program
 python3 process_management.py
+
